@@ -42,7 +42,7 @@ Full methodology: [FAN-METHODOLOGY.md](FAN-METHODOLOGY.md)
 
 This repo includes a ready-to-use **Claude Agent Skill** that runs the complete FAN workflow with live Semrush keyword validation and outputs pre-populated GEO briefs for writers.
 
-→ [`skill/SKILL.md`](skill/SKILL.md) — installation and usage instructions inside.
+→ (https://github.com/annayork303/fan-framework/blob/main/SKILL.md)`](SKILL.md) — installation and usage instructions inside.
 
 ## Who this is for
 
@@ -53,6 +53,10 @@ Content managers, SEO professionals, and small business owners who want their co
 **Anna York** is an AI visibility consultant and educator based in Germany, working in both English-language and DACH markets. She is the founder of **Citation School**, author of the newsletter **The AI Citation Report**, a LinkedIn Top AI Voice, and a partner of Semrush and Ahrefs.
 
 - Website: [anna-york.com](https://anna-york.com)
+- LinkedIn: in/anna-york-seo
+- Instagram: annayork.ai
+- X: @anna_york_ai
+- TikTok: @annayork.ai
 - Newsletter: The AI Citation Report
 
 ## Citing this methodology

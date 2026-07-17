@@ -1,4 +1,4 @@
-# fan-framework
+# GEO Keyword Research Methodology
 The FAN Framework: GEO keyword research methodology for AI search visibility (Fan-out Mapping, Authority Signals, Node Architecture)
 # The FAN Framework — GEO Keyword Research Methodology
 

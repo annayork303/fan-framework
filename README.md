@@ -42,7 +42,7 @@ Full methodology: [FAN-METHODOLOGY.md](FAN-METHODOLOGY.md)
 
 This repo includes a ready-to-use **Claude Agent Skill** that runs the complete FAN workflow with live Semrush keyword validation and outputs pre-populated GEO briefs for writers.
 
-→ (https://github.com/annayork303/fan-framework/blob/main/SKILL.md)`](SKILL.md) — installation and usage instructions inside.
+→ (https://github.com/annayork303/fan-framework/blob/main/SKILL.md) — installation and usage instructions inside.
 
 ## Who this is for
 
